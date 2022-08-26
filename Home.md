@@ -1,0 +1,1 @@
+Start  On será uma plataforma onde startups, microempresas e pessoas com ideias de negócios poderão publicar suas empresas para que possíveis investidores e clientes possam conhecer seus produtos, servindo como uma rede social para a integração de novos negócios que precisam de investimento e visibilidade com pessoas que possam se tornar investidores ou clientes.
