@@ -3,4 +3,5 @@ Problema: existem muitas novas microempresas e startups que precisam de investim
 Resumo: rede social para a integração de novos negócios que precisam de investimento e visibilidade com pessoas que possam se tornar investidores ou clientes.
  
 Usuários: startups, microempresas , pessoas com ideias para começar um negócio, investidores, pessoas com dinheiro para investir, mas com medo da bolsa.
+ 
  Critérios de qualidade: plataforma ser intuitiva e fácil de usar, startups serem mostradas para possíveis investidores, investidores conseguirem navegar e achar empresas do seu gosto, promover comunicação entre as partes
